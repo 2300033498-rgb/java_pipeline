@@ -12,14 +12,14 @@ pipeline {
         stage('Compile') {
             steps {
                 // Compile the Java program
-                sh 'javac AddTwoNumbers.java'
+                bat 'javac AddTwoNumbers.java'
             }
         }
 
         stage('Run') {
             steps {
                 // Run the Java program
-                sh 'java AddTwoNumbers'
+                bat 'java AddTwoNumbers'
             }
         }
     }
